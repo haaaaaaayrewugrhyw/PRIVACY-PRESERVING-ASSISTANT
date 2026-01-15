@@ -41,7 +41,7 @@ logging:
 
 global_retriever:
   backend: google
-  google_api_key: "AIzaSyD3Sb3yzq4W36loUO4Ryx7XX-IIXoJZ8zQ"
-  google_cx: "0680f58529cc44825"
+  google_api_key: "YOUR API KEY"
+  google_cx: "YOUR"
   max_results: 10
   enable_summary: true
