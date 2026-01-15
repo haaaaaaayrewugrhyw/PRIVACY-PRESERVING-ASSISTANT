@@ -1,0 +1,49 @@
+# =============================================
+# 🤖 MODEL CONFIGURATION
+# LLM and embedding models for retrieval_qa
+# =============================================
+
+llm:
+  # Choose a local or hybrid model
+  # For privacy and performance, we’ll use Mistral-7B-Instruct-v0.2
+  
+  model_name: TinyLlama/TinyLlama-1.1B-Chat-v1.0
+
+
+  # Embedding model for similarity search
+  embedding_model: "sentence-transformers/all-MiniLM-L6-v2"
+
+  # Context size (max tokens input)
+  context_window: 4096
+
+
+  # Device configuration
+  device: "cuda"   # "cuda" or "cpu"
+
+  # Temperature for response diversity
+  temperature: 0.2
+
+  # Max new tokens to generate
+  max_tokens: 2048
+
+  # Enable half-precision (FP16) inference if GPU supports it
+  use_fp16: true
+
+  # Local path fallback for offline mode
+  local_model_path: "models/mistral/"
+
+
+embedding_cache:
+  # Whether to cache computed embeddings locally
+  enabled: true
+  path: "vector_store_cache/"
+
+  # Cache expiration in hours (0 = never expire)
+  ttl_hours: 72
+
+
+evaluation:
+  # Confidence scoring parameters for iterative refinement
+  completeness_weight: 0.6
+  factuality_weight: 0.4
+  rerank_threshold: 0.8

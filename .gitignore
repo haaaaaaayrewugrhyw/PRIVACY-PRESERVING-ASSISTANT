@@ -1,0 +1,67 @@
+# ======================
+# Python
+# ======================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# ======================
+# Virtual Environments
+# ======================
+venv/
+.venv/
+env/
+
+# ======================
+# Logs
+# ======================
+logs/
+*.log
+
+# ======================
+# Data & Indexes (PRIVATE)
+# ======================
+data/
+*.db
+*.sqlite
+*.faiss
+*.index
+*.pkl
+
+# ======================
+# Ingestion runtime artifacts
+# ======================
+ingestion/drive/credentials.json
+ingestion/drive/token.pickle
+ingestion/drive_manifest.pkl
+ingestion/synced_drive/
+
+# ======================
+# OS / IDE
+# ======================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ======================
+# Secrets
+# ======================
+.env
+# ======================
+# Nested virtual environments
+# ======================
+personal_env/
+*/personal_env/
+
+# ======================
+# Runtime caches
+# ======================
+retrieval_qa/cache/
+
+# ======================
+# Temporary review files
+# ======================
+git_status.txt
+file_structure.txt

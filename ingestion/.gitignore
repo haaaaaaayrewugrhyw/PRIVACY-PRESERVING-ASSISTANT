@@ -1,0 +1,27 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+env/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# FAISS index and metadata
+faiss_index.index
+faiss_meta.pkl
+
+# Google Drive token
+drive/token.pickle
+
+# Temporary files
+*.tmp
+*.temp

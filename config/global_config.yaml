@@ -1,0 +1,47 @@
+# =============================================
+# 🔧 GLOBAL CONFIGURATION
+# For both drive_embedder and retrieval_qa systems
+# =============================================
+
+retrieval:
+  # Number of top documents to retrieve from each source
+  top_k_local: 5
+  top_k_global: 8
+
+  # Retrieval sources can be extended (e.g., APIs, databases)
+  sources:
+    - local
+    - global
+
+  # Threshold for cosine similarity filtering (0-1)
+  similarity_threshold: 0.65
+
+  # Timeout for external/global queries (seconds)
+  timeout: 10
+
+
+fusion:
+  # Default weights for local vs. global context
+  local_weight: 0.65
+  global_weight: 0.35
+
+  # Iterative reasoning configuration
+  max_iterations: 3
+  confidence_threshold: 0.75
+
+  # Whether to use adaptive reweighting based on confidence score
+  adaptive_reweighting: true
+
+
+logging:
+  # Where to store subsystem-specific logs
+  path: logs/retrieval_qa/retrieval_qa.log
+  level: INFO   # DEBUG | INFO | WARNING | ERROR
+  rotation: 5MB # rotate logs when size exceeded
+
+global_retriever:
+  backend: google
+  google_api_key: "AIzaSyD3Sb3yzq4W36loUO4Ryx7XX-IIXoJZ8zQ"
+  google_cx: "0680f58529cc44825"
+  max_results: 10
+  enable_summary: true

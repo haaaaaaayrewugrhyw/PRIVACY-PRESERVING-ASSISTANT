@@ -1,0 +1,16 @@
+llm:
+  local:
+    model_name: mistralai/Mistral-7B-Instruct-v0.2
+    device: auto
+    max_new_tokens: 512
+    temperature: 0.0
+
+  fallback:
+    use_hf_hub: false
+    use_openai: false
+
+
+embeddings:
+  local:
+    model_name: sentence-transformers/all-MiniLM-L6-v2
+    normalize: true
